@@ -59,3 +59,10 @@
 
 *Part 2*
 > [Loquinerio.travel.py](q2/destination_manager.py)
+
+### ***Programming Activity 5***
+*Part 1*
+> [Loquinerio.science.py](q2/science_supply_organizer.py)
+
+*Part 2*
+> [Loquinerio.classroom.py](q2/classroom_attendance.py)
